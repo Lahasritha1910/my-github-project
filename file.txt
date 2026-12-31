@@ -1,1 +1,1 @@
-Initial content
+User 1: Updated content from branch X
