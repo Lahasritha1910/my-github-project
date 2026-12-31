@@ -7,3 +7,4 @@ Master branch update.
 =======
 feature-A branch update.
 >>>>>>> feature-A
+update from user 1
