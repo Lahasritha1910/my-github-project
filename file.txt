@@ -1,1 +1,1 @@
-User 2: Updated content from branch Y
+User 1: Updated content from branch X
