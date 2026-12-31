@@ -7,5 +7,3 @@ Master branch update.
 =======
 feature-A branch update.
 >>>>>>> feature-A
-
-This is my new change for the revert commit experiment.
